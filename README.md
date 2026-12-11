@@ -1,5 +1,8 @@
 # AMEX Shadowing Program Project
 
+## Demo
+https://drive.google.com/file/d/15oNdOHSgxE3p86J1Byu19_J7LqIL95o8/view?usp=sharing
+
 ## Overview
 Using **Machine Learning (ML)** to determine **Customer Risk Rating (CRR)** in real-world scenarios, accounting for **outdated or missing data**. The goal is to predict CRR in a way that mirrors **corporate processes**.
 
